@@ -1,6 +1,6 @@
-# Neuronex — Satellite Downlink Dashboard
+# Neuronex Satellite Downlink Dashboard
 
-**Edge AI Satellite Downlink System** — Real-time dashboard for monitoring ML-classified image transmission from Pi 3B+ via LoRa/ESP32 bridge.
+**Edge AI Satellite Downlink System**  Real time dashboard for monitoring ML classified image transmission from Pi 3B+ via LoRa/ESP32 bridge.
 
 ## Architecture
 
@@ -243,4 +243,4 @@ docker-compose -f docker-compose.yml -f docker-compose.prod.yml up -d
 
 ## License
 
-MIT — Built for satellite downlink demonstration.
+MIT Built for satellite downlink demonstration.
